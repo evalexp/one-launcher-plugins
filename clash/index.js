@@ -243,7 +243,7 @@ export function on_select(item) {
 
     case "dash": {
       const { port, secret } = getClashPortAndSecret();
-      const url = `http://127.0.0.1:${port}/ui/metacubexd/#/setup?host=127.0.0.1&hostname=127.0.0.1&port=${port}&secret=${secret}`;
+      const url = `http://127.0.0.1:${port}/ui/metacubexd/?host=127.0.0.1&hostname=127.0.0.1&port=${port}&secret=${secret}#/proxies`;
       console.info("正在打开控制台: " + url);
       launcher.shell.open(url);
       break;
